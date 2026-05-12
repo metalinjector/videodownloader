@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "R1VJQWFrKwWulvExgpKkp"
+uri = "file://screenshots/video-downloader.jpg"
+type = "image"
+title = "Video Downloader — текущее состояние"
